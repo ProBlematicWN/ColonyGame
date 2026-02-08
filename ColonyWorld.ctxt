@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=ColonyWorld
+comment1.params=
+comment1.target=ColonyWorld()
+comment10.params=amount
+comment10.target=boolean\ useWood(int)
+comment11.params=
+comment11.target=int\ getWood()
+comment2.params=
+comment2.target=void\ prepare()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=void\ spawnResources()
+comment5.params=amount
+comment5.target=void\ addWood(int)
+comment6.params=amount
+comment6.target=void\ addStone(int)
+comment7.params=amount
+comment7.target=void\ addFood(int)
+comment8.params=
+comment8.target=int\ getFood()
+comment9.params=amount
+comment9.target=boolean\ useFood(int)
+numComments=12
